@@ -13,12 +13,12 @@
 // rxd = 9
 
 // Redefine UART1 serial log output to avoid collision with UART0 for GPS.
-#define SERIAL2_TX 4
-#define SERIAL2_RX 5
+//#define SERIAL2_TX 4
+//#define SERIAL2_RX 5
 
 // Redefine I2C0 pins to avoid collision with UART1/Serial2.
-#define I2C_SDA 8
-#define I2C_SCL 9
+//#define I2C_SDA 8
+//#define I2C_SCL 9
 
 #define HAS_GPS 1
 
